@@ -149,8 +149,8 @@ open video-detector-enhanced.html
 
 1. **Clone the repository**:
 ```bash
-git clone https://github.com/ychenfen/video-processing-tools.git
-cd video-processing-tools
+git clone https://github.com/ychenfen/cape-telegram-downloader.git
+cd cape-telegram-downloader
 ```
 
 2. **Make scripts executable**:
@@ -317,8 +317,8 @@ open video-detector-enhanced.html
 
 1. **克隆仓库**:
 ```bash
-git clone https://github.com/ychenfen/video-processing-tools.git
-cd video-processing-tools
+git clone https://github.com/ychenfen/cape-telegram-downloader.git
+cd cape-telegram-downloader
 ```
 
 2. **使脚本可执行**:
